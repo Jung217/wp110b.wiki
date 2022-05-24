@@ -1,3 +1,10 @@
 [w3schools/html](https://www.w3schools.com/html/default.asp)
 <br/>
 [Html基礎介紹](https://www.youtube.com/watch?v=CLUPkcLQm64)
+<table>
+<tr>
+<td>語言
+<td>
+<td>功能
+</tr>
+</table>
