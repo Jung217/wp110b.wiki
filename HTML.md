@@ -20,4 +20,4 @@
 </tr>
 </table>
 <p>以下用{}代替<></p>
-<p>{!DOCTYPE html}表文件為html </p>
+{!DOCTYPE html}表文件為html
