@@ -19,4 +19,4 @@
 <td>動畫 功能
 </tr>
 </table>
-<p>htmlspacial(<!DOCTYPE html>)表文件為html </p>
+<p>htmlspecialchars(<!DOCTYPE html>)表文件為html </p>
