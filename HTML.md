@@ -4,7 +4,7 @@
 <table>
 <tr>
 <td>語言
-<td>
+<td>>>
 <td>功能
 </tr>
 </table>
