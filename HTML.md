@@ -19,4 +19,5 @@
 <td>動畫 功能
 </tr>
 </table>
+<p>以下用{}代替<></p>
 <p>{!DOCTYPE html}表文件為html </p>
