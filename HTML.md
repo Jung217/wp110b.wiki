@@ -7,7 +7,7 @@
 [Fooish 程式技術](https://www.fooish.com/)
 <hr/>
 
-<p>我的筆記</p>
+<h2>我的筆記</h2>
 
 [筆記](https://jung217.github.io/wp110b/homework/HTML/NOTE1.0.html)
  
