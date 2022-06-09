@@ -9,5 +9,5 @@
 
 <p>我的筆記</p>
 
-[筆記](*)
+[筆記](https://jung217.github.io/wp110b/homework/HTML/NOTE1.0.html)
  
