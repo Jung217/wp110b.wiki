@@ -1,5 +1,4 @@
-
-<br/>
+<p>參考資料</p>
 
 [w3schools/html](https://www.w3schools.com/html/default.asp)
 <br/>
@@ -7,6 +6,8 @@
 <br/>
 [Fooish 程式技術](https://www.fooish.com/)
 <hr/>
+
 <p>我的筆記</p>
+
 [筆記](*)
  
