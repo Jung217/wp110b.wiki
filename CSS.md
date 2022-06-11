@@ -1,4 +1,4 @@
-<h2>筆記</h2>
+<h2>我的筆記</h2>
 
 [筆記](https://jung217.github.io/wp110b//homework/HTML/NOTE2.0.html)
 
