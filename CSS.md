@@ -13,3 +13,7 @@
 [MDN WEB (CSS)](https://developer.mozilla.org/zh-CN/docs/Learn/CSS)
 <br/>
 [圖解：CSS Flex](https://www.casper.tw/css/2017/07/21/css-flex/)
+<br/>
+[陳鍾誠的課程社團](https://www.facebook.com/groups/ccccourse/)
+
+
