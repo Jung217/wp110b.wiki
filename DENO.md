@@ -8,3 +8,15 @@
 <h2>安裝Deno</h2>
 <p>Using PowerShell (Windows):</P>
 <p>iwr https://deno.land/x/install/install.ps1 -useb | iex</P>
+<hr/>
+<h2>確認下載是否成功<h2>
+<p>deno --version</p>
+<p>如果成功，會跳出版本資訊</p>
+<hr/>
+<h2>升級版本<h2>
+<p>deno upgrade</p>
+<hr/>
+<h2>使用<h2>
+<p>打開終端機輸入 :</p>
+<p>deno run 檔名.js</p>
+<p>如果不同資料夾，要輸入相對路徑才可以</p>
