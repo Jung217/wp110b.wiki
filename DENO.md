@@ -20,3 +20,7 @@
 <p>打開終端機輸入 :</p>
 <p>deno run 檔名.js</p>
 <p>如果不同資料夾，要輸入相對路徑才可以</p>
+<br/><br/>
+<h2>參考資料</h2>
+
+[陳鍾誠的課程社團](https://www.facebook.com/groups/ccccourse/)
