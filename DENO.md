@@ -23,4 +23,7 @@
 <br/><br/>
 <h2>參考資料</h2>
 
+[Deno網站](https://deno.land/manual@v1.21.2/getting_started/installation)
+
 [陳鍾誠的課程社團](https://www.facebook.com/groups/ccccourse/)
+
