@@ -13,6 +13,6 @@
 [Flickr](https://www.freeiconspng.com/uploads/flickr-icon-0.png) 
 [github](https://cdn-icons-png.flaticon.com/512/25/25231.png)</p>
 
-<p>照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a>
+<p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a>
 <br/>
 <br/>
