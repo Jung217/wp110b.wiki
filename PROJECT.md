@@ -19,7 +19,7 @@
 <br/>
 <h1>專案內容</h1>
 
-[Demo 影片](*)
+[Demo 影片](https://youtu.be/GmOIQ8XwZ6A)
 <br/>
 <h3>Topbar</h3>
 <p>此部分修改自上述網址，topbar蠻困難的，修改過後有小bug，有時縮不回去</p>
