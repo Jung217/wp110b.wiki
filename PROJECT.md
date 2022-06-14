@@ -17,7 +17,6 @@
 <p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a></p>
 <p>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫</p>
 <br/>
-<br/>
 <h2>專案內容</h2>
 
 [Demo 影片](*)
