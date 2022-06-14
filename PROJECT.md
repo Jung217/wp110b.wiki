@@ -28,7 +28,7 @@
 <p>用id快速跳到所選部分</p>
 <p>Home頭像用Js讓滑鼠滑過會變照片，滑走變回來</p>
 <p>Photo的部分，照片排版嘗試使用flex製作</p>
-<p>About的圖片掛連結</p>
+<p>About的icno都有掛連結</p>
 <br/>
 <h3>Comment</h3>
 <p>標題用Css製作特效</p>
