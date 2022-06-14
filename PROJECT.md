@@ -1,12 +1,14 @@
 <h2>參考資料</h2>
 
-<p>[Topbar](https://gitlab.com/ccc110/wp/-/blob/master/11-app/dropdown/01-topbar/index.html)</p>
+[Topbar](https://gitlab.com/ccc110/wp/-/blob/master/11-app/dropdown/01-topbar/index.html)
+<br/>
+[Css note](https://jung217.github.io/wp110b/homework/HTML/NOTE2.0.html#fle)
+<br/>
+[Js using](https://youtu.be/yZwlW5INhgk)
+<br/>
+<p>Pic :
 
-<p>[Css note](https://jung217.github.io/wp110b/homework/HTML/NOTE2.0.html#fle)</p>
-
-<p>[Js using](https://youtu.be/yZwlW5INhgk)</p>
-
-<p>Pic : [IG](https://upload.wikimedia.org/wikipedia/commons/5/58/Instagram-Icon.png) 
+[IG](https://upload.wikimedia.org/wikipedia/commons/5/58/Instagram-Icon.png) 
 
 [FB](https://ic-hit.cnu.edu.tw/USER/Userfile/file/ff220108101723877134_l.png?t=1641608244836) 
 
