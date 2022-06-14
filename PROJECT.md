@@ -1,4 +1,4 @@
-<h2>參考資料</h2>
+<h1>參考資料</h1>
 
 [Topbar](https://gitlab.com/ccc110/wp/-/blob/master/11-app/dropdown/01-topbar/index.html)
 <br/>
@@ -17,7 +17,7 @@
 <p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a></p>
 <p>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫</p>
 <br/>
-<h2>專案內容</h2>
+<h1>專案內容</h1>
 
 [Demo 影片](*)
 
