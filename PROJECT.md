@@ -8,11 +8,13 @@
 <br/>
 <p>Png icon :
 
+[signin](https://www.ngc.org.tw/images/all/user.png)
 [IG](https://upload.wikimedia.org/wikipedia/commons/5/58/Instagram-Icon.png) 
 [FB](https://ic-hit.cnu.edu.tw/USER/Userfile/file/ff220108101723877134_l.png?t=1641608244836) 
 [Flickr](https://www.freeiconspng.com/uploads/flickr-icon-0.png) 
 [github](https://cdn-icons-png.flaticon.com/512/25/25231.png)</p>
 
-<p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a>
+<p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a></p>
+<p>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫</p>
 <br/>
 <br/>
