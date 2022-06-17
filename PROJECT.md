@@ -15,7 +15,7 @@
 [github](https://cdn-icons-png.flaticon.com/512/25/25231.png)</p>
 
 <p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a></p>
-<p><b>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫</b></p>
+<h3>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫<h3>
 <br/>
 <h1>專案內容</h1>
 
