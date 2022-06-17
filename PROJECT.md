@@ -15,14 +15,14 @@
 [github](https://cdn-icons-png.flaticon.com/512/25/25231.png)</p>
 
 <p>其他照片都來自<a href="https://www.flickr.com/photos/cjc217">my flickr</a></p>
-<p>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫</p>
+<p><b>除Topbar部分外，Html、Css、Js均改自先前習題及自行編寫</b></p>
 <br/>
 <h1>專案內容</h1>
 
 [Demo 影片](https://youtu.be/GmOIQ8XwZ6A)
 <br/>
 <h3>Topbar</h3>
-<p>此部分修改自上述網址，topbar蠻困難的，修改過後有小bug，有時縮不回去</p>
+<p>此部分修改自上述網址，改動顏色及觸發方式，topbar蠻困難的，修改過後有小bug，有時縮不回去</p>
 <br/>
 <h3>Home、Photo、about</h3>
 <p>用id快速跳到所選部分</p>
